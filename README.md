@@ -1,2 +1,11 @@
-# high-school-math-ai-lesson-planning-prd
-高中数学 AI 备课表单 PRD 与教学流程设计
+# 高中数学 AI 备课表单 PRD
+
+本仓库收录高中数学 AI 备课表单需求文档及教学流程设计。
+
+## 文档
+
+- [高中数学 AI 备课表单 PRD V2.2](高中数学-AI备课表单-PRD-V2.2.md)
+
+## 当前范围
+
+一期交付：教案 Word、作业 Word、教案可选导出 PDF。PPT 课件生成列为二期能力。
